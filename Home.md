@@ -1,4 +1,8 @@
-Proyecto CondiMarket-Movil
+# Proyecto CondiMarket-Movil
+
+Aplicación movil CondiMarket diseñada para la venta de condimentos 
+
+## Descripción
 
 | Nombre       | Rol           | Correo |
 |-------------|--------------|--------|
