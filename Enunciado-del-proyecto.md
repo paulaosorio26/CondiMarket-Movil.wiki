@@ -1,4 +1,4 @@
-## Enunciado del proyecto
+## Descripción.
 
 La aplicación móvil CondiMarket diseñada para la venta de condimentos y especias, permitiendo a los usuarios explorar, comprar y recibir productos de manera rápida y eficiente.
 
