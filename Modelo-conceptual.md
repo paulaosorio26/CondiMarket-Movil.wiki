@@ -1,3 +1,5 @@
-![](https://drive.google.com/file/d/1UVW_AVR8mz_pgKivRb6BtFFnLAL5F_3X/view?usp=drive_link)
+### Diagrama de clases
+![](https://github.com/paulaosorio26/CondiMarket-Movil/blob/main/D_Clases_BG.png)
 
-![](https://drive.google.com/file/d/1gNSfWX2LfDQ2xeEARkIQ4n1SkHnW8cL8/view?usp=drive_link)
+### Diagrama Entidad relación
+![](https://github.com/paulaosorio26/CondiMarket-Movil/blob/main/ER_2_BG.png)
