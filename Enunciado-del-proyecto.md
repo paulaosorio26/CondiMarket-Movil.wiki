@@ -18,7 +18,7 @@ Facilitar la compra de condimentos a través de una experiencia digital intuitiv
 * Restaurantes, Supermercados y comercios gastronómicos
 * Amantes de la cocina y especias artesanales
 
-### Requerimientos
+### Requerimientos principales
 
 1. Puede registrarse en la aplicación.
 2. Puede visualizar el catálogo de productos (condimentos y especias disponibles).
