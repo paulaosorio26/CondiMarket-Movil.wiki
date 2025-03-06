@@ -6,6 +6,7 @@
 * [Requerimientos](Requerimientos)
 * [Casos de Uso](Casos-de-Uso)
 * [Historias de usuario](Historias-de-usuario)
+* [Backlog](Backlog)
 ***
 ### Diseño de la solución
 * [Diseño UML de la solución](Diseño-UML-de-la-solución)
