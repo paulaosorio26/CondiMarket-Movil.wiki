@@ -5,4 +5,6 @@
 ### Análisis
 * [Requerimientos](Requerimientos)
 * [Historias de usuario](Historias-de-usuario)
+* [Arquitectura del sistema](Arquitectura-del-sistema)
+
 
