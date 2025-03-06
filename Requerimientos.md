@@ -1,3 +1,5 @@
+## Requerimientos funcionales
+
 | **Código** | **Descripción** | **Rol** | **Usuario Funcional** |
 |------------|---------------|---------|----------------------|
 | RF-001 | El usuario debe registrarse en la aplicación proporcionando su nombre, correo electrónico, contraseña, número de teléfono y dirección de entrega para crear una cuenta. | Usuario | Cliente |
@@ -18,3 +20,16 @@
 | RF-016 | El usuario debe consultar el estado de envío de su pedido ingresando a la sección de seguimiento y verificando la actualización en tiempo real. | Usuario | Cliente |
 | RF-017 | El usuario debe calificar un producto asignando una puntuación de 1 a 5 estrellas y, opcionalmente, escribiendo un comentario sobre su experiencia. | Usuario | Cliente |
 | RF-018 | El administrador debe gestionar las opiniones de los usuarios respondiendo comentarios o reportando aquellos que sean inapropiados. | Administrador | Administrador de plataforma |
+
+## Requerimientos no funcionales 
+
+| **Código**  | **Descripción** | **Rol** | **Usuario Funcional** |
+|------------|---------------|---------|----------------------|
+| RNF-001 | La aplicación debe contar con una interfaz intuitiva y fácil de navegar para que los usuarios puedan realizar compras sin complicaciones. | Sistema | Cliente |
+| RNF-002 | El sistema debe responder rápidamente a las acciones del usuario, asegurando que la carga de productos y el procesamiento de pedidos no superen los 3 segundos. | Sistema | Cliente |
+| RNF-003 | El sistema debe cifrar la información personal y financiera de los usuarios utilizando protocolos de seguridad para proteger los datos sensibles. | Sistema | Cliente |
+| RNF-004 | La arquitectura del sistema debe ser escalable para soportar el crecimiento de la base de usuarios y pedidos sin afectar el rendimiento. | Sistema | Administrador de plataforma |
+| RNF-005 | El sistema debe estar disponible 24/7 con mecanismos de respaldo y recuperación ante fallos para garantizar su operatividad en todo momento. | Sistema | Administrador de plataforma |
+| RNF-006 | La aplicación debe ser compatible con dispositivos Android e iOS, garantizando una experiencia uniforme en ambas plataformas. | Sistema | Cliente |
+| RNF-007 | El código del sistema debe ser modular, documentado y mantenible para facilitar futuras actualizaciones y mejoras sin afectar su estabilidad. | Sistema | Desarrollador |
+
