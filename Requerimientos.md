@@ -2,7 +2,7 @@
 
 | **Código** | **Descripción** | **Rol** | **Usuario Funcional** |
 |------------|---------------|---------|----------------------|
-| RF-001 | El usuario debe registrarse en la aplicación proporcionando su nombre, correo electrónico, contraseña, número de teléfono y dirección de entrega para crear una cuenta. | Usuario | Cliente |
+| RF-001 | El usuario debe registrarse en la aplicación móvil proporcionando su nombre, correo electrónico, contraseña, número de teléfono y dirección de entrega para crear una cuenta. | Usuario | Cliente |
 | RF-002 | El usuario debe iniciar sesión en la aplicación ingresando su correo electrónico y contraseña o utilizando autenticación externa mediante OAuth 2.0. | Usuario | Cliente |
 | RF-003 | El usuario debe recuperar su contraseña solicitando un enlace de restablecimiento que se enviará a su correo electrónico registrado. | Usuario | Cliente |
 | RF-004 | El usuario debe editar su perfil modificando su nombre, número de teléfono, dirección de entrega y métodos de pago según sea necesario. | Usuario | Cliente |
@@ -18,7 +18,7 @@
 | RF-014 | El sistema debe enviar notificaciones promocionales a los usuarios registrados con mensajes sobre ofertas y descuentos. | Sistema | Cliente |
 | RF-015 | El usuario debe seleccionar un método de envío antes de confirmar su compra, registrando la opción elegida junto con la dirección de entrega. | Usuario | Cliente |
 | RF-016 | El usuario debe consultar el estado de envío de su pedido ingresando a la sección de seguimiento y verificando la actualización en tiempo real. | Usuario | Cliente |
-| RF-017 | El usuario debe calificar un producto asignando una puntuación de 1 a 5 estrellas y, opcionalmente, escribiendo un comentario sobre su experiencia. | Usuario | Cliente |
+| RF-017 | El usuario debe calificar un producto asignando una puntuación de 1 a 5 estrellas y, opcional, escribir un comentario sobre su experiencia. | Usuario | Cliente |
 | RF-018 | El administrador debe gestionar las opiniones de los usuarios respondiendo comentarios o reportando aquellos que sean inapropiados. | Administrador | Administrador de plataforma |
 
 ## Requerimientos no funcionales 
