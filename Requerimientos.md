@@ -3,7 +3,7 @@
 | **Código** | **Descripción** | **Rol** | **Usuario Funcional** |
 |------------|---------------|---------|----------------------|
 | RF-001 | El usuario debe registrarse en la aplicación móvil proporcionando su nombre, correo electrónico, contraseña, número de teléfono y dirección de entrega para crear una cuenta. | Usuario | Cliente |
-| RF-002 | El usuario debe iniciar sesión en la aplicación ingresando su correo electrónico y contraseña o utilizando autenticación externa mediante OAuth 2.0. | Usuario | Cliente |
+| RF-002 | El usuario debe iniciar sesión en la aplicación ingresando su correo electrónico y contraseña. | Usuario | Cliente |
 | RF-003 | El usuario debe recuperar su contraseña solicitando un enlace de restablecimiento que se enviará a su correo electrónico registrado. | Usuario | Cliente |
 | RF-004 | El usuario debe editar su perfil modificando su nombre, número de teléfono, dirección de entrega y métodos de pago según sea necesario. | Usuario | Cliente |
 | RF-005 | El usuario debe explorar el catálogo de productos y visualizar una lista de condimentos con imágenes, descripciones y precios. | Usuario | Cliente |
