@@ -2,7 +2,7 @@
 |------------|-----------------|--------------|
 | [CU01](CU01) | Registrar usuario | Alta |
 | [CU02](CU02) | Iniciar sesión | Alta |
-| CU03 | Recuperar contraseña | Media |
+| [CU03](CU03) | Recuperar contraseña | Media |
 | CU04 | Editar perfil | Media |
 | CU05 | Explorar catálogo de productos | Alta |
 | CU06 | Buscar y filtrar productos | Alta |
