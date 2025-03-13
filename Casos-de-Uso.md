@@ -1,6 +1,6 @@
 | **Código** | **Nombre corto** | **Prioridad** |
 |------------|-----------------|--------------|
-| [CU01](CU01 Registrar usuario) | Registrar usuario | Alta |
+| [CU01](CU01) | Registrar usuario | Alta |
 | CU02 | Iniciar sesión | Alta |
 | CU03 | Recuperar contraseña | Media |
 | CU04 | Editar perfil | Media |
