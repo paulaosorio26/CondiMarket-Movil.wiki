@@ -1,7 +1,7 @@
 | ID   | Nombre             | Historia de Usuario | Responsable |
 |------|----------------------------|---------------------|-------------|
 | [HU01](HU01) | Registro de usuario        | Como usuario, quiero registrarme en la aplicación proporcionando mi nombre, correo, contraseña, teléfono y dirección para crear una cuenta. | @Giselle |
-| [HU02](HU02) | Inicio de sesión           | Como usuario, quiero iniciar sesión con mi correo y contraseña o mediante autenticación OAuth 2.0 para acceder a mi cuenta. | @Giselle |
+| [HU02](HU02) | Inicio de sesión           | Como usuario, quiero iniciar sesión con mi correo y contraseña o mediante autenticación (email y clave) para acceder a mi cuenta. | @Giselle |
 | [HU03](HU03) | Recuperación de contraseña | Como usuario, quiero recuperar mi contraseña solicitando un enlace de restablecimiento a mi correo electrónico. | @Giselle |
 | [HU04](HU04) | Edición de perfil          | Como usuario, quiero editar mi perfil para actualizar mi información personal y métodos de pago. | @Giselle |
 | [HU05](HU05) | Exploración de catálogo    | Como usuario, quiero explorar el catálogo de productos para ver imágenes, descripciones y precios de los condimentos. | @Paula |
