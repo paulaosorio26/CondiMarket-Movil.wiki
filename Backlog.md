@@ -19,6 +19,44 @@
 | HU17   | Calificación de producto     | XS    |          |          |          |          | X        | @Giselle    |
 | HU18   | Gestión de opiniones         | M     |          |          |          |          | X        | @Paula      |
 
+# Sprint Backlog (1)
+| Código | HU                     | PHU | Responsable |
+|--------|------------------------|-----|-------------|
+| HU01   | Registro de usuario    | M   | @Giselle    |
+| HU02   | Inicio de sesión       | S   | @Giselle    |
+| HU05   | Exploración de catálogo | M   | @Paula      |
+| HU07   | Agregar al carrito     | S   | @Paula      |
+
+# Sprint Backlog (2)
+| Código | HU                     | PHU | Responsable |
+|--------|------------------------|-----|-------------|
+| HU03   | Recuperación de contraseña | XS  | @Giselle    |
+| HU04   | Edición de perfil      | S   | @Giselle    |
+| HU06   | Búsqueda y filtrado    | S   | @Paula      |
+| HU08   | Modificar carrito      | S   | @Paula      |
+
+# Sprint Backlog (3)
+| Código | HU                     | PHU | Responsable |
+|--------|------------------------|-----|-------------|
+| HU09   | **Realizar pedido (Pivote)** | L   | @Giselle    |
+| HU12   | Pago de pedido         | L   | @Paula      |
+| HU10   | Historial de pedidos   | S   | @Giselle    |
+| HU11   | Estado del pedido      | XS  | @Giselle    |
+
+# Sprint Backlog (4)
+| Código | HU                     | PHU | Responsable |
+|--------|------------------------|-----|-------------|
+| HU13   | Confirmación de pago   | M   | @Paula      |
+| HU15   | Selección de método de envío | S   | @Paula      |
+| HU14   | Notificaciones promocionales | S   | @Giselle    |
+
+# Sprint Backlog (5)
+| Código | HU                     | PHU | Responsable |
+|--------|------------------------|-----|-------------|
+| HU16   | Seguimiento del envío  | M   | @Paula      |
+| HU17   | Calificación de producto | XS  | @Giselle    |
+| HU18   | Gestión de opiniones   | M   | @Paula      |
+
 ***
 Dado su nivel de complejidad, [HU09](https://github.com/paulaosorio26/CondiMarket-Movil/wiki/Backlog/HU09) - Realizar pedido se usará como Pivote (L), y a partir de ella asignaremos las tallas de camiseta al resto de historias:
 
