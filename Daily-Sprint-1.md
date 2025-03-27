@@ -21,9 +21,4 @@
 
 ---
 
-📌 **Notas adicionales:**  
-Si hay bloqueos o problemas, se discutirán en la siguiente reunión.  
-
----
-
 ✍ **Última actualización:** _22-03-2025_  
