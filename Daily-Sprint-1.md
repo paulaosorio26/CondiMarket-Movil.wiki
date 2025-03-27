@@ -2,7 +2,7 @@
 ### 📌💡
 
 # Dailys Sprint 1  
-## Fecha: 22-03-2025 3:00 PM  
+## Daily 1. Fecha: 22-03-2025 3:00 PM  
 
 ### Asistentes  
 - ⬜ _Scrum Master_  
