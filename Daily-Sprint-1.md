@@ -43,4 +43,4 @@
 | HU-05 | Paula       | Implementé la consulta de productos en la base de datos. | Diseñando la vista del catálogo en el frontend. | Conectar la vista con la API.                  |
 | HU-07 | Paula       | Finalicé la funcionalidad para agregar productos al carrito. | Validando cantidades y restricciones.          | Implementar la vista del carrito en el frontend. |
 
-
+✍ **Última actualización:** _26-03-2025_
