@@ -12,4 +12,4 @@
 * [Arquitectura del sistema](Arquitectura-del-sistema)
 ***
 ### Formatos
-* [Daily Sprint 1](Daily_Sprint_1)
+* [Daily Sprint 1](Daily-Sprint-1)
