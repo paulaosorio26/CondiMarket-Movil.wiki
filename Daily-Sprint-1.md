@@ -5,11 +5,29 @@ Daily 2. Fecha 22-03-2025 3:00 pm
 
 ### 📌💡
 
-| **ID**  | **Nombre**               | **Historia de Usuario** | **Responsable** | **¿Qué hice?** | **¿Qué estoy haciendo?** | **¿Qué haré?** |
-|---------|--------------------------|------------------------|----------------|----------------|------------------|------------------|
-| HU01    | Registro de usuario      | Como usuario, quiero registrarme en la aplicación proporcionando mi nombre, correo, contraseña, teléfono y dirección para crear una cuenta. | @Giselle | Configuré la base de datos y la estructura del backend. | Implementando la API de registro. | Probar la API y conectar con frontend. |
-| HU02    | Inicio de sesión         | Como usuario, quiero iniciar sesión con mi correo y contraseña o mediante autenticación (email y clave) para acceder a mi cuenta. | @Giselle | Creé los endpoints básicos de autenticación. | Implementando la validación de usuario. | Integrar con JWT y pruebas. |
-| HU05    | Exploración de catálogo  | Como usuario, quiero explorar el catálogo de productos para ver imágenes, descripciones y precios de los condimentos. | @Paula | Definí el esquema de la base de datos. | Desarrollando la consulta de productos. | Implementar el frontend para mostrar productos. |
-| HU07    | Agregar al carrito       | Como usuario, quiero agregar productos al carrito seleccionando la cantidad deseada para comprarlos posteriormente. | @Paula | Creé el modelo del carrito en la base de datos. | Programando la funcionalidad para añadir productos. | Validar cantidades y crear pruebas unitarias. |
+# Dailys Sprint 1  
+## Daily 2 - Fecha: 22-03-2025 3:00 PM  
+
+### Asistentes  
+- ⬜ _Scrum Master_  
+- ✅ _Product Owner_  
+- ⬜ _Paula - Develop_  
+- ⬜ _Giselle - Develop_  
+
+## 🚀 Avances del día  
+
+| HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
+|------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
+| HU-01 | Giselle     | Configuré la base de datos y la estructura del backend. | Implementando la API de registro.      | Probar la API y conectar con frontend.     |
+| HU-02 | Giselle     | Creé los endpoints básicos de autenticación.         | Implementando la validación de usuario.         | Integrar con JWT y pruebas.     |
+| HU-05 | Paula       | Definí el esquema de la base de datos.  | Desarrollando la consulta de productos.         | Implementar el frontend para mostrar productos.   |
+| HU-07 | Paula       | Creé el modelo del carrito en la base de datos.  | Programando la funcionalidad para añadir productos.      | Validar cantidades y crear pruebas unitarias. |
 
 ---
+
+📌 **Notas adicionales:**  
+Si hay bloqueos o problemas, se discutirán en la siguiente reunión.  
+
+---
+
+✍ **Última actualización:** _22-03-2025_  
