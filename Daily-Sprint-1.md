@@ -1,8 +1,5 @@
 ### 📝 Daily Standup - Día 1
-
-#### 👩‍💻 Programadoras:  
-- **Giselle**  
-- **Paula**  
+ 
 
 ---
 
