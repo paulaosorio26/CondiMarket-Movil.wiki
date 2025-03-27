@@ -6,7 +6,7 @@
 
 ---
 
-### 📌 Estado de las Historias de Usuario
+### 📌💡
 
 | **ID**  | **Nombre**               | **Historia de Usuario** | **Responsable** | **¿Qué hice?** | **¿Qué estoy haciendo?** | **¿Qué haré?** |
 |---------|--------------------------|------------------------|----------------|----------------|------------------|------------------|
@@ -16,8 +16,3 @@
 | HU07    | Agregar al carrito       | Como usuario, quiero agregar productos al carrito seleccionando la cantidad deseada para comprarlos posteriormente. | @Paula | Creé el modelo del carrito en la base de datos. | Programando la funcionalidad para añadir productos. | Validar cantidades y crear pruebas unitarias. |
 
 ---
-
-💡 **Notas:**  
-- 🔹 Revisar conexión entre frontend y backend.  
-- 🔹 Coordinar con el equipo de diseño sobre la interfaz del catálogo.  
-- 🔹 Definir pruebas unitarias antes de la siguiente iteración.  
