@@ -1,6 +1,6 @@
 ### 📝 Daily Standup - Día 1
  
-
+Daily 2. Fecha 22-03-2025 3:00 pm
 ---
 
 ### 📌💡
