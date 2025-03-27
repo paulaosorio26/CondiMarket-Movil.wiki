@@ -10,5 +10,6 @@
 ### Diseño de la solución
 * [Diseño UML de la solución](Diseño-UML-de-la-solución)
 * [Arquitectura del sistema](Arquitectura-del-sistema)
-
-### Daily's Spring
+***
+### Formatos
+* [Daily Sprint 1](Daily_Sprint_1)
