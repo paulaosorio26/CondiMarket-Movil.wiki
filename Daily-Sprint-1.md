@@ -20,7 +20,7 @@ Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - d
 
 
 # Dailys Sprint 1  
-## Daily 2 - Fecha: 26-03-2025 3:00 PM  
+## Daily 2 - Fecha: 26-03-2025 7:00 PM  
 
 Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
 
@@ -42,9 +42,9 @@ Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - d
 
 | HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
 |------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
-| HU-01 | Giselle     | Corregí la base de datos para registro  | Implementando endpoinds de registro         | Realizar pruebas de conexion.               |
-| HU-02 | Paula     | Configuré los datos básicos de inicio de sesión | Implementando endpoids de inicio de sesión             | realizar pruebas de conexión.         |
+| HU-01 | Giselle     | Realizó pruebas de conexión    | Creación de manual de marca (Estandarizar colores, tipo de letra, etc)        | Primera vista (mockup)              |
+| HU-02 | Paula     | Realizó pruebas de conexión | Creación de manual de marca (Estandarizar colores, tipo de letra, etc)             | Primera vista (mockup)        |
 
-✍ **Última actualización:** _26-03-2025_
+✍ **Última actualización:** _31-03-2025_
 
 
