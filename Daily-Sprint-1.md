@@ -10,8 +10,8 @@ Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - d
 
 | HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
 |------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
-| HU-01 | Giselle     | Configuré la base de datos y la estructura del backend. | Implementando la API de registro.      | Probar la API y conectar con frontend.     |
-| HU-02 | Paula     | Configure los datos basicos de inicio de sesion     | Implementando los datos basicos        | Verificar para la conexión del frontend     |
+| HU-05 | Giselle     | Configuré la base de datos y la estructura del backend. | Implementando El catalogo de productos  | Probar el API     |
+| HU-06 | Paula     | Configuré las funciones para filtrar productos  | Implementando el catalogo de productos   | Verificar para la conexión del frontend     |
 
 ---
 
@@ -28,8 +28,8 @@ Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - d
 
 | HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
 |------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
-| HU-01 | Giselle     | Corregí la base de datos para registro  | Implementando endpoinds de registro         | Realizar pruebas de conexion.               |
-| HU-02 | Paula     | Configuré los datos básicos de inicio de sesión | Implementando endpoids de inicio de sesión             | realizar pruebas de conexión.         |
+| HU-05 | Giselle     | Corregí la base de datos de los productos  | Realizar pruebas de conexión | Integración con el frontend  | 
+| HU-06 | Paula     | Configuré las formas de filtrado de productos | Realizar pruebas de filtrado | Integración con el frontend  |
 
 ✍ **Última actualización:** _26-03-2025_
 
@@ -42,8 +42,8 @@ Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - d
 
 | HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
 |------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
-| HU-01 | Giselle     | Realizó pruebas de conexión    | Creación de manual de marca (Estandarizar colores, tipo de letra, etc)        | Primera vista (mockup)              |
-| HU-02 | Paula     | Realizó pruebas de conexión | Creación de manual de marca (Estandarizar colores, tipo de letra, etc)             | Primera vista (mockup)        |
+| HU-05 | Giselle     | Realizó pruebas de conexión    | Creación de manual de marca (Estandarizar colores, tipo de letra, etc)        | Primera vista (mockup)              |
+| HU-05 | Paula     | Realizó pruebas de conexión | Creación de manual de marca (Estandarizar colores, tipo de letra, etc)             | Primera vista (mockup)        |
 
 ✍ **Última actualización:** _31-03-2025_
 
@@ -55,8 +55,8 @@ Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - d
 
 | HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
 |------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
-| HU-01 | Giselle     | Mockup de Registro    |         |               |
-| HU-02 | Paula     | Mockup de Inicio de sesión |              |        |
+| HU-05 | Giselle     | Mockup de Registro    |         |               |
+| HU-06 | Paula     | Mockup de Inicio de sesión |              |        |
 
 ✍ **Última actualización:** _02-04-2025_
 
