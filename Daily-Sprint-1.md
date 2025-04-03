@@ -32,3 +32,19 @@ Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - d
 | HU-02 | Paula     | Configuré los datos básicos de inicio de sesión | Implementando endpoids de inicio de sesión             | realizar pruebas de conexión.         |
 
 ✍ **Última actualización:** _26-03-2025_
+
+# Dailys Sprint 1 
+## Daily 3 - Fecha: 31-03-2025 3:00 PM  
+
+Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
+
+## 🚀 Avances del día  
+
+| HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
+|------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
+| HU-01 | Giselle     | Corregí la base de datos para registro  | Implementando endpoinds de registro         | Realizar pruebas de conexion.               |
+| HU-02 | Paula     | Configuré los datos básicos de inicio de sesión | Implementando endpoids de inicio de sesión             | realizar pruebas de conexión.         |
+
+✍ **Última actualización:** _26-03-2025_
+
+
