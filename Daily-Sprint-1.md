@@ -4,8 +4,7 @@
 # Dailys Sprint 1  
 ## Daily 1. Fecha: 22-03-2025 3:00 PM  
 
-
-Asistentes: ⬜ `_Eldoc Tora - Scrum master_`  ✅ `_Goz Ader - Product owner_`  ⬜ _`Elsa Patero - develop`_ 
+Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_ 
 
 ## 🚀 Avances del día  
 
@@ -23,11 +22,7 @@ Asistentes: ⬜ `_Eldoc Tora - Scrum master_`  ✅ `_Goz Ader - Product owner_` 
 # Dailys Sprint 1  
 ## Daily 2 - Fecha: 26-03-2025 3:00 PM  
 
-### Asistentes  
-- ⬜ _Scrum Master_  
-- ✅ _Product Owner_  
-- ⬜ _Paula - Develop_  
-- ⬜ _Giselle - Develop_  
+Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
 
 ## 🚀 Avances del día  
 
