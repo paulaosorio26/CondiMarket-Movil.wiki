@@ -47,7 +47,7 @@ Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - d
 
 ✍ **Última actualización:** _31-03-2025_
 
-## Daily 3 - Fecha: 02-04-2025 7:00 PM  
+## Daily 3 - Fecha: 04-04-2025 7:00 PM  
 
 Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
 
@@ -55,9 +55,18 @@ Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - d
 
 | HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
 |------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
-| HU-05 | Giselle     | Mockup de Registro    |         |               |
-| HU-06 | Paula     | Mockup de Inicio de sesión |              |        |
+| HU-01 | Giselle     | Pruebas de creación de productos   | Mockup de Registro         | Revición e investigación para crear frontend               |
+| HU-02 | Paula     | Pruebas de filtrado de productos |  Mockup de Inicio de sesión    | Revisión e investigación para crear frontend        |
 
-✍ **Última actualización:** _02-04-2025_
+✍ **Última actualización:** _09-04-2025_
 
+Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
 
+## 🚀 Avances del día  
+
+| HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
+|------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
+| HU-01 | Giselle     | Mockup de registro  | Configuración frontend | Desarrollo de registro backend  |
+| HU-02 | Paula     | Mockup de Inicio de sesión | Configuración frontend   | Desarrolo de login backend  |
+
+✍ **Última actualización:** _09-04-2025_
