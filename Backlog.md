@@ -22,13 +22,20 @@
 | [HU18](HU18)   | Gestión de opiniones         | M     |          |          |          |          | X        | @Paula      |
 
 ## Sprint Backlog (1)
-| Código | HU                     | PHU | Responsable |
-|--------|------------------------|-----|-------------|
-| [HU01](HU01)   | Registro de usuario backend    | M   | @Giselle    |
-| [HU01](HU01)   | Registro de usuario frontend   | S   | @Giselle    |
-| [HU02](HU02)   | Inicio de sesión backend | S   | @Paula      |
-| [HU02](HU02)   | Inicio de sesión frontend  | S   | @Paula      |
+| Código     | HU                    | PHU                          | Responsable |
+|------------|------------------------|-------------------------------|-------------|
+| [HU05](HU05) | Exploración de catálogo   | Exploración de catálogo backend  | @Giselle     |
+| [HU06](HU06) | Búsqueda y filtrado       | Búsqueda y filtrado backend      | @Paula      |
 
+
+## Sprint Backlog (2)
+| Código     | HU                    | PHU                          | Responsable |
+|------------|------------------------|-------------------------------|-------------|
+| [HU01](HU01) | Registro de usuario       | Registro de usuario backend      | @Giselle    |
+| [HU01](HU01) | Registro de usuario       | Registro de usuario frontend     | @Giselle    |
+| [HU02](HU02) | Inicio de sesión          | Inicio de sesión backend         | @Paula    |
+| [HU02](HU02) | Inicio de sesión          | Inicio de sesión frontend        | @Paula    |
+| [HU03](HU03) | Recuperación de contraseña| Recuperación de contraseña frontend | @Paula |
 
 ***
 Dado su nivel de complejidad, [HU09](https://github.com/paulaosorio26/CondiMarket-Movil/wiki/Backlog/HU09) - Realizar pedido se usará como Pivote (L), y a partir de ella asignaremos las tallas de camiseta al resto de historias:
