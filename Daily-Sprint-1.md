@@ -55,7 +55,7 @@ Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - d
 
 | HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
 |------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
-| HU-01 | Giselle     | Pruebas de creación de productos   | Mockup de Registro         | Revición e investigación para crear frontend               |
+| HU-01 | Giselle     | Pruebas de creación de productos   | Mockup de Registro         | Revisión e investigación para crear frontend               |
 | HU-02 | Paula     | Pruebas de filtrado de productos |  Mockup de Inicio de sesión    | Revisión e investigación para crear frontend        |
 
 ✍ **Última actualización:** _04-04-2025_
