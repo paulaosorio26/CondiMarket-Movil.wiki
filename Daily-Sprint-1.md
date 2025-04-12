@@ -19,7 +19,7 @@ Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - d
 
 
 
-# Dailys Sprint 1  
+
 ## Daily 2 - Fecha: 26-03-2025 7:00 PM  
 
 Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
@@ -47,7 +47,7 @@ Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - d
 
 ✍ **Última actualización:** _31-03-2025_
 
-## Daily 3 - Fecha: 04-04-2025 7:00 PM  
+## Daily 4 - Fecha: 04-04-2025 7:00 PM  
 
 Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
 
@@ -58,8 +58,9 @@ Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - d
 | HU-01 | Giselle     | Pruebas de creación de productos   | Mockup de Registro         | Revición e investigación para crear frontend               |
 | HU-02 | Paula     | Pruebas de filtrado de productos |  Mockup de Inicio de sesión    | Revisión e investigación para crear frontend        |
 
-✍ **Última actualización:** _09-04-2025_
+✍ **Última actualización:** _04-04-2025_
 
+## Daily 5 - Fecha: 09-04-2025 7:00 PM  
 Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
 
 ## 🚀 Avances del día  
