@@ -1,5 +1,29 @@
 ### 📌💡
 
+## Daily 7 - Fecha: 30-04-2025 7:00 PM 
+Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
+
+## 🚀 Avances del día  
+
+| HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
+|------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
+| HU-01 | Giselle     |Configuracion bd render  | Desarrollo frontend para visualizar catalogo y productos | Configuracion docker para despliegue en render |
+| HU-02 | Paula     | Configuracion bd render | Desarrolo frontend para filtro de productos  |Configuracion docker para despliegue en render |
+
+✍ **Última actualización:** _30-04-2025_
+
+## Daily 6 - Fecha: 25-04-2025 7:00 PM 
+Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
+
+## 🚀 Avances del día  
+
+| HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
+|------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
+| HU-01 | Giselle     |Configuración frontend  | Desarrollo frontend para visualizar catalogo y productos | Configuracion bd render  |
+| HU-02 | Paula     | Configuración frontend | Desarrolo frontend para filtro de productos    | Configuracion bd render |
+
+✍ **Última actualización:** _25-04-2025_
+
 ## Daily 5 - Fecha: 09-04-2025 7:00 PM  
 Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
 
