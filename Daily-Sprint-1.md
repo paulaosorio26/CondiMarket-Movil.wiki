@@ -1,5 +1,56 @@
-
 ### 📌💡
+
+## Daily 5 - Fecha: 09-04-2025 7:00 PM  
+Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
+
+## 🚀 Avances del día  
+
+| HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
+|------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
+| HU-01 | Giselle     | Mockup de registro  | Configuración frontend | Desarrollo de registro backend  |
+| HU-02 | Paula     | Mockup de Inicio de sesión | Configuración frontend   | Desarrolo de login backend  |
+
+✍ **Última actualización:** _09-04-2025_
+
+## Daily 4 - Fecha: 04-04-2025 7:00 PM  
+
+Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
+
+## 🚀 Avances del día  
+
+| HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
+|------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
+| HU-01 | Giselle     | Pruebas de creación de productos   | Mockup de Registro         | Revisión e investigación para crear frontend               |
+| HU-02 | Paula     | Pruebas de filtrado de productos |  Mockup de Inicio de sesión    | Revisión e investigación para crear frontend        |
+
+✍ **Última actualización:** _04-04-2025_
+
+# Dailys Sprint 1 
+## Daily 3 - Fecha: 31-03-2025 7:00 PM  
+
+Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
+
+## 🚀 Avances del día  
+
+| HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
+|------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
+| HU-05 | Giselle     | Realizó pruebas de conexión    | Creación de manual de marca (Estandarizar colores, tipo de letra, etc)        | Primera vista (mockup)              |
+| HU-05 | Paula     | Realizó pruebas de conexión | Creación de manual de marca (Estandarizar colores, tipo de letra, etc)             | Primera vista (mockup)        |
+
+✍ **Última actualización:** _31-03-2025_
+
+## Daily 2 - Fecha: 26-03-2025 7:00 PM  
+
+Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
+
+## 🚀 Avances del día  
+
+| HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
+|------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
+| HU-05 | Giselle     | Corregí la base de datos de los productos  | Realizar pruebas de conexión | Integración con el frontend  | 
+| HU-06 | Paula     | Configuré las formas de filtrado de productos | Realizar pruebas de filtrado | Integración con el frontend  |
+
+✍ **Última actualización:** _26-03-2025_
 
 # Dailys Sprint 1  
 ## Daily 1. Fecha: 22-03-2025 3:00 PM  
@@ -16,58 +67,3 @@ Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - d
 ---
 
 ✍ **Última actualización:** _22-03-2025_  
-
-
-
-
-## Daily 2 - Fecha: 26-03-2025 7:00 PM  
-
-Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
-
-## 🚀 Avances del día  
-
-| HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
-|------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
-| HU-05 | Giselle     | Corregí la base de datos de los productos  | Realizar pruebas de conexión | Integración con el frontend  | 
-| HU-06 | Paula     | Configuré las formas de filtrado de productos | Realizar pruebas de filtrado | Integración con el frontend  |
-
-✍ **Última actualización:** _26-03-2025_
-
-# Dailys Sprint 1 
-## Daily 3 - Fecha: 31-03-2025 7:00 PM  
-
-Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
-
-## 🚀 Avances del día  
-
-| HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
-|------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
-| HU-05 | Giselle     | Realizó pruebas de conexión    | Creación de manual de marca (Estandarizar colores, tipo de letra, etc)        | Primera vista (mockup)              |
-| HU-05 | Paula     | Realizó pruebas de conexión | Creación de manual de marca (Estandarizar colores, tipo de letra, etc)             | Primera vista (mockup)        |
-
-✍ **Última actualización:** _31-03-2025_
-
-## Daily 4 - Fecha: 04-04-2025 7:00 PM  
-
-Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
-
-## 🚀 Avances del día  
-
-| HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
-|------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
-| HU-01 | Giselle     | Pruebas de creación de productos   | Mockup de Registro         | Revisión e investigación para crear frontend               |
-| HU-02 | Paula     | Pruebas de filtrado de productos |  Mockup de Inicio de sesión    | Revisión e investigación para crear frontend        |
-
-✍ **Última actualización:** _04-04-2025_
-
-## Daily 5 - Fecha: 09-04-2025 7:00 PM  
-Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
-
-## 🚀 Avances del día  
-
-| HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
-|------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
-| HU-01 | Giselle     | Mockup de registro  | Configuración frontend | Desarrollo de registro backend  |
-| HU-02 | Paula     | Mockup de Inicio de sesión | Configuración frontend   | Desarrolo de login backend  |
-
-✍ **Última actualización:** _09-04-2025_
