@@ -7,8 +7,8 @@ Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - d
 
 | HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
 |------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
-| HU-01 | Giselle     |Configuracion bd render  | Desarrollo frontend para visualizar catalogo y productos | Configuracion docker para despliegue en render |
-| HU-02 | Paula     | Configuracion bd render | Desarrolo frontend para filtro de productos  |Configuracion docker para despliegue en render |
+| HU-01 | Giselle     |Configuración bd render  | Desarrollo frontend para visualizar catalogo y productos | Configuracion docker para despliegue en render |
+| HU-02 | Paula     | Configuración bd render | Desarrollo frontend para filtro de productos  | Integracion de back con frontend|
 
 ✍ **Última actualización:** _30-04-2025_
 
