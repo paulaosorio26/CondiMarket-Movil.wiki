@@ -11,3 +11,6 @@ Aplicación movil CondiMarket diseñada para la venta de condimentos
 
 ### Proyecto Backend
 https://github.com/giselleandrea/CondiMarket_backend
+
+### Backend en Render 
+https://condimarket-backend.onrender.com
