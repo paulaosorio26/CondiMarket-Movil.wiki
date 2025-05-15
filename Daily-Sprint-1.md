@@ -1,16 +1,36 @@
 ### 📌💡
 
-
-
-## Daily 11 - Fecha: 12-05-2025 7:00 PM 
+## Daily 13 - Fecha: 14-05-2025 7:00 PM 
 Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
 
 ## 🚀 Avances del día  
 
 | HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
 |------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
-| HU-07 | Paula     |Trabajando en el frontend de agregar al carrito | Pruebas de agregar al carrito | Arreglar conflictos |
-| HU-12 | Giselle     | Trabajando en el frontend de pago del pedido  | Pruebas de el pago de pedido | Arreglar conflictos|
+| HU-07 | Paula     |Revisar commits para restablecer ramas | Integracion con el backend | Revisar integración y pull request |
+| HU-12 | Giselle     |Pruebas del backend  | Integración con el frontend | Revisar integración y pull request|
+
+## Daily 12 - Fecha: 12-05-2025 7:00 PM 
+Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
+
+## 🚀 Avances del día  
+
+| HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
+|------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
+| HU-07 | Paula     |Solucione conflictos,Trabajando en el frontend de agregar al carrito | Pruebas de agregar al carrito | Arreglar conflictos |
+| HU-12 | Giselle     |Solucione conflictos, Trabajando en el frontend de pago del pedido  | Pruebas de el pago de pedido | Arreglar conflictos|
+
+
+
+## Daily 11 - Fecha: 10-05-2025 7:00 PM 
+Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
+
+## 🚀 Avances del día  
+
+| HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
+|------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
+| HU-07 | Paula     |Frontend para agregar al carrito | Solucionando problemas de librerias | Revisar librerias con Giselle |
+| HU-12 | Giselle     | Frontend para pago del pedido  | Solucionando conflictos | Solucionar pull request|
 
 ## Daily 10 - Fecha: 09-05-2025 7:00 PM 
 Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
@@ -21,8 +41,6 @@ Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - d
 |------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
 | HU-07 | Paula     |Configurando el backend para agregar al carrito | Pruebas de agregar al carrito | Frontend para agregar al carrito |
 | HU-12 | Giselle     | Configurando backend para el pago del pedido  | Pruebas de el pago de pedido | Frontend para pago del pedido|
-
-
 
 ## Daily 9 - Fecha: 06-05-2025 7:00 PM 
 Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
