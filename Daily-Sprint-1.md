@@ -1,6 +1,6 @@
 ### 📌💡
 
-## Daily 9 - Fecha: 09-05-2025 7:00 PM 
+## Daily 10 - Fecha: 09-05-2025 7:00 PM 
 Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
 
 ## 🚀 Avances del día  
