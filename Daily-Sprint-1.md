@@ -1,5 +1,17 @@
 ### 📌💡
 
+
+
+## Daily 11 - Fecha: 12-05-2025 7:00 PM 
+Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
+
+## 🚀 Avances del día  
+
+| HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
+|------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
+| HU-07 | Paula     |Trabajando en el frontend de agregar al carrito | Pruebas de agregar al carrito | Arreglar conflictos |
+| HU-12 | Giselle     | Trabajando en el frontend de pago del pedido  | Pruebas de el pago de pedido | Arreglar conflictos|
+
 ## Daily 10 - Fecha: 09-05-2025 7:00 PM 
 Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
 
