@@ -13,3 +13,5 @@
 ***
 ### Formatos
 * [Daily Sprint 1](Daily-Sprint-1)
+* [Daily Sprint 2](Daily-Sprint-2)
+* [Daily Sprint 3](Daily-Sprint-3)
