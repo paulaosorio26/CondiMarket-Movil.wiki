@@ -1,6 +1,28 @@
 # Dailys Sprint 3 
 ### 📌💡
 
+## Daily 6 - Fecha: 21-05-2025 7:00 PM 
+Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
+
+## 🚀 Avances del día  
+
+| HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
+|------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
+| HU-07 | Paula     |Revisar integración y pull request |Solución de errores en el frontend| Solucionar errores con ramas de github|
+| HU-12 | Giselle     |Revisar integración y pull request |Solucionar errores del backend| Revisar de pull request back y front|
+
+
+## Daily 5 - Fecha: 19-05-2025 7:30 PM 
+Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
+
+## 🚀 Avances del día  
+
+| HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
+|------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
+| HU-07 | Paula     |Integracion con el backend  |Revisar integración y pull request| Solución de errores en el frontend|
+| HU-12 | Giselle     |Integración con el frontend | Revisar integración y pull request| Solucionar errores del backend|
+
+
 ## Daily 4 - Fecha: 14-05-2025 7:00 PM 
 Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
 
