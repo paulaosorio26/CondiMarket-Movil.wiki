@@ -1,6 +1,20 @@
 # Dailys Sprint 2  
 ### 📌💡
 
+## Daily 5 - Fecha: 06-05-2025 7:00 PM 
+Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
+
+## 🚀 Avances del día  
+
+| HU   | Desarrollador | ¿Qué hice?                                      | ¿Qué hago?                                      | ¿Qué voy a hacer?                              |
+|------|-------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
+| HU-01 | Giselle     |Configuracion docker para despliegue en render | Backend para registro de usuario | Frontend para registro de usuario |
+| HU-02 | Paula     | Integración de back con front para el catalogo  | Frontend para inicio de sesión | Frontend para inicio de sesión|
+
+Bloqueos: Android estudio no tuvo un buen rendimiento con las maquinas para el desarrollo del frontend, estamos buscando otras alternativas. 
+
+✍ **Última actualización:** _02-05-2025_
+
 ## Daily 4 - Fecha: 02-05-2025 8:30 PM 
 Asistentes: ✅ `Giselle Quiceno Osorio - develop`  ✅ _`Paula Osorio Páez - develop`_  
 
