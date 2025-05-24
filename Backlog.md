@@ -3,7 +3,7 @@
 | Código | HU                           | Talla | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | Responsable |
 |--------|------------------------------|-------|----------|----------|----------|----------|----------|-------------|
 | [HU01](HU01)   | Registro de usuario          | M     |         | X          |          |          |          | @Giselle    |
-| [HU02](HU02)   | Inicio de sesión             | S     |         | X         |          |          |          | @Giselle    |
+| [HU02](HU02)   | Inicio de sesión             | S     |         | X         |          |          |          | @Paula    |
 | [HU05](HU05)   | Exploración y detalles del catálogo de productos      | M     | X        |          |          |          |          | @Paula      |
 | [HU07](HU07)   | Agregar al carrito           | S     |         |          |          |          |          | @Paula      |
 | [HU03](HU03)   | Recuperación de contraseña   | XS    |          | X        |          |          |          | @Giselle    |
