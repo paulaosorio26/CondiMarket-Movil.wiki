@@ -5,10 +5,10 @@
 | [HU01](HU01)   | Registro de usuario          | M     |         | X          |          |          |          | @Giselle    |
 | [HU02](HU02)   | Inicio de sesión             | S     |         | X         |          |          |          | @Paula    |
 | [HU05](HU05)   | Exploración y detalles del catálogo de productos      | M     | X        |          |          |          |          | @Paula      |
-| [HU07](HU07)   | Agregar al carrito           | S     |         | X         |          |          |          | @Paula      |
-| [HU03](HU03)   | Recuperación de contraseña   | XS    |          | X        |          |          |          | @Giselle    |
-| [HU04](HU04)   | Edición de perfil            | S     |          | X        |          |          |          | @Giselle    |
-| [HU06](HU06)   | Búsqueda y filtrado de productos        | S     | X         |         |          |          |          | @Giselle      |
+| [HU07](HU07)   | Agregar al carrito           | S     |         |          |          |          |          | @Paula      |
+| [HU03](HU03)   | Recuperación de contraseña   | XS    |          |         |          |          |          | @Giselle    |
+| [HU04](HU04)   | Edición de perfil            | S     |          |         |          |          |          | @Giselle    |
+| [HU06](HU06)   | Búsqueda y filtrado de productos        | S     |          |         |          |          |          | @Giselle      |
 | [HU08](HU08)   | Modificar carrito            | S     |          |          | X        |          |          | @Paula      |
 | [HU09](HU09)   | **Realizar pedido (Pivote)** | L     |          |          | X        |          |          | @Giselle    |
 | [HU12](HU12)   | Pago de pedido               | L     |          |          | X        |          |          | @Paula      |
