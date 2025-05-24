@@ -5,7 +5,7 @@
 | [HU01](HU01)   | Registro de usuario          | M     |         | X          |          |          |          | @Giselle    |
 | [HU02](HU02)   | Inicio de sesión             | S     |         | X         |          |          |          | @Paula    |
 | [HU05](HU05)   | Exploración y detalles del catálogo de productos      | M     | X        |          |          |          |          | @Paula      |
-| [HU07](HU07)   | Agregar al carrito           | S     |         |          |          |          |          | @Paula      |
+| [HU07](HU07)   | Agregar al carrito           | S     |         | X         |          |          |          | @Paula      |
 | [HU03](HU03)   | Recuperación de contraseña   | XS    |          | X        |          |          |          | @Giselle    |
 | [HU04](HU04)   | Edición de perfil            | S     |          | X        |          |          |          | @Giselle    |
 | [HU06](HU06)   | Búsqueda y filtrado de productos        | S     | X         |         |          |          |          | @Paula      |
