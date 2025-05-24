@@ -8,7 +8,7 @@
 | [HU07](HU07)   | Agregar al carrito           | S     |         | X         |          |          |          | @Paula      |
 | [HU03](HU03)   | Recuperación de contraseña   | XS    |          | X        |          |          |          | @Giselle    |
 | [HU04](HU04)   | Edición de perfil            | S     |          | X        |          |          |          | @Giselle    |
-| [HU06](HU06)   | Búsqueda y filtrado de productos        | S     | X         |         |          |          |          | @Paula      |
+| [HU06](HU06)   | Búsqueda y filtrado de productos        | S     | X         |         |          |          |          | @Giselle      |
 | [HU08](HU08)   | Modificar carrito            | S     |          |          | X        |          |          | @Paula      |
 | [HU09](HU09)   | **Realizar pedido (Pivote)** | L     |          |          | X        |          |          | @Giselle    |
 | [HU12](HU12)   | Pago de pedido               | L     |          |          | X        |          |          | @Paula      |
